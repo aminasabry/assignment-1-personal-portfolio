@@ -1,0 +1,49 @@
+body {
+    background-color: #eef5ff;
+}
+
+h1 {
+    color: #0057B8;
+}
+
+h2 {
+    color: #0057B8;
+    font-size: 25px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+#demo {
+    color: #003B80;
+    font-size: 35px;
+    text-align: center;
+}
+
+p {
+    color: #243B53;
+    font-size: 16px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+h3 {
+    color: #003B80;
+    text-align: center;
+}
+div {
+    border: 2px solid #0057B8;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px;
+    background-color: #ffffff;
+}
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+   
+}
+
+.links {
+    text-align: center;
+   margin: 25px;
+}
